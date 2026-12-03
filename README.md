@@ -6,7 +6,7 @@ The QapybaLAB project consists of computational tools to support Physics teachin
 
 **CARNOT TOOLS**: a computational tool to convert between different temperature scales.
 
-**MAXWELL TOOLS**: a computational tool to convert between the several unit systems commonly used in electromagnetism.
+**MAXWELL TOOLS**: a computational tool to convert between the several unit systems commonly used in electromagnetism and a visualization tool for electric field lines, electric field intensity, equipotential lines, and electric potential.
 
 Each Jupyter notebook consists of a text cell, which briefly explains how the tool works, and a code cell that, when executed, provides access to a simplified graphical interface for using the tool's features.
 
