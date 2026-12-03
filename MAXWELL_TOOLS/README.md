@@ -1,4 +1,6 @@
-The MAXWELL TOOLS project consists of computational tools to support ELectromagnetism teaching and learning. Currently, there is a graphical interface to convert between the several unit systems commonly used in the subject.
+The MAXWELL TOOLS project consists of computational tools to support ELectromagnetism teaching and learning. Currently, there are:
+- a graphical interface to convert between the several unit systems commonly used in the subject;
+- a visualization tool for electric field lines, electric field intensity, equipotential lines, and electric potential.
 
 Each Jupyter notebook consists of a text cell, which briefly explains how the tool works, and a code cell that, when executed, provides access to a simplified graphical interface for using the tool's features.
 
