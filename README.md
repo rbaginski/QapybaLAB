@@ -2,7 +2,7 @@ The QapybaLAB project consists of computational tools to support Physics teachin
 
 **LAB TOOLS**: 6 computational tools to support experimental data analysis in physical sciences lab classes, including statistical analysis, uncertainties propagation, curve fitting, data interpolation, data smoothing, spectral analysis, and MOSFET electrical parameters extraction;
 
-**NEWTON TOOLS**: 5 computational tools to analyse 1D kinematics, compute force resultants in 2D, simulate 3D particle dynamics (given the force and the initial conditions), simulate 3D particle dynamics with conservative forces (given the potential energy and the initial conditions), and simulate particle dynamics with central forces.
+**NEWTON TOOLS**: 6 computational tools to analyse 1D kinematics, compute force resultants in 2D, simulate 3D particle dynamics (given the force and the initial conditions), simulate 3D particle dynamics with conservative forces (given the potential energy and the initial conditions), simulate particle dynamics with central forces, and explore phase portraits of 2D dynamical systems.
 
 **CARNOT TOOLS**: a computational tool to convert between different temperature scales.
 
